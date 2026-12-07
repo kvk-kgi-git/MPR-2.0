@@ -2084,7 +2084,7 @@
         const inactive = () => mount(shell(h('div', { class: 'box' }, h('div', { class: 'stop' }, 'Reporting is INACTIVE'))));
 
         async function start() {
-            try { const s = await run('getAppState'); S.logos = s.logos; S.otp = s.otp; s.active ? loginView() : inactive() }
+            try { const s = await run('getAppState'); if (s.logos && s.logos.some(Boolean)) S.logos = s.logos; S.otp = s.otp; s.active ? loginView() : inactive() }
             catch (e) { mount(shell(h('div', { class: 'box' }, h('div', { class: 'err' }, e.message), h('button', { class: 'add', onclick: start }, 'Try again')))) }
         }
         function loginView(msg) {
