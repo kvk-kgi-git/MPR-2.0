@@ -1924,7 +1924,7 @@
         Element.prototype.replaceChildren = function (...k) { return _rp.apply(this, _cl(k)) };
         const NEW = '+ Add new product', MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
         const BEN = ['SC/ST (Male)', 'Others (Male)', 'SC/ST (Female)', 'Others (Female)'];
-        let S = { token: '', email: '', data: null, D: null, tab: '', errs: [], fe: {}, open: {}, logos: ['', ''] };
+        let S = { token: '', email: '', data: null, D: null, tab: '', errs: [], fe: {}, open: {}, logos: ['assets/images/logos/icar.png', 'assets/images/logos/tnbrd.png'] };
 
         /* ---------- helpers ---------- */
         const h = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [x, v] of Object.entries(a)) { if (x === 'class') e.className = v; else if (x.startsWith('on')) e.addEventListener(x.slice(2), v); else if (v !== false && v != null) e.setAttribute(x, v) } k.flat(9).filter(c => c !== false && c != null).forEach(c => e.append(c.nodeType ? c : document.createTextNode(c))); return e };
