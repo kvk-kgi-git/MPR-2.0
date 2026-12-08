@@ -39,7 +39,7 @@ A mobile-friendly web app for KVK staff to submit their monthly progress report 
  │  index.html         │ ───────────────► │  Code.gs (API)   │ ────────────► │ Data sheets │
  │  front-end only     │ ◄─────────────── │  doPost() router │ ◄──────────── │ DASHBOARD   │
  └─────────────────────┘      JSON        └──────────────────┘               │ !variables  │
-                                                                              └─────────────┘
+                                                                             └─────────────┘
 ```
 
 - **Front-end:** a single `index.html` (HTML, CSS, JavaScript, no framework), hosted on GitHub Pages.
