@@ -477,7 +477,6 @@
             border-radius: 20px;
             padding: 14px 16px;
             box-shadow: var(--shadow);
-            margin: 20 0 0 0;
         }
 
         .hdr::after {
@@ -1904,6 +1903,26 @@
             text-align: right
         }
 
+        /* extra top margin for the header on all screen sizes */
+        .hdr,
+        body.adm .hdr.adm {
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 600px) {
+            .hdr,
+            body.adm .hdr.adm {
+                margin-top: 16px;
+            }
+        }
+        
+        @media (min-width: 900px) {
+            .hdr,
+            body.adm .hdr.adm {
+                margin-top: 28px;
+            }
+        }
+        
         .t tr.click {
             cursor: pointer
         }
